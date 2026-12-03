@@ -28,7 +28,7 @@
   }
  ],
  "updated": {
-  "bank": "2026-11-27",
+  "bank": "2026-12-03",
   "credit_card": "2026-12-01",
   "brokerage": "2026-12-01",
   "debit_card": "2026-12-02",
@@ -37,6 +37,138 @@
  },
  "offers": [
   {
+   "id": "mo-ks-il-ok-co-commerce-bank-1000-checking-bonus",
+   "category": "bank",
+   "institution": "Commerce Bank",
+   "title": "Commerce Bank $1,000 Checking Bonus",
+   "reward_type": "cash",
+   "reward_value": 1000,
+   "regions": [
+    "MO",
+    "KS",
+    "IL",
+    "OK",
+    "CO"
+   ],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/mo-ks-il-ok-co-commerce-bank-1000-checking-bonus/",
+   "published": "2026-12-08",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
+  },
+  {
+   "id": "ca-only-san-mateo-credit-union-100-checking-bonus-direct-deposit-not-required",
+   "category": "bank",
+   "institution": "Monterra Credit Union (San Mateo Credit Union)",
+   "title": "Monterra Credit Union (San Mateo Credit Union) $150 Checking Bonus",
+   "reward_type": "cash",
+   "reward_value": 150,
+   "regions": [
+    "CA"
+   ],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/ca-only-san-mateo-credit-union-100-checking-bonus-direct-deposit-not-required/",
+   "published": "2026-12-07",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
+  },
+  {
+   "id": "ut-cyprus-credit-union-300-checking-bonus",
+   "category": "bank",
+   "institution": "Cyprus Credit Union",
+   "title": "Cyprus Credit Union $300 Checking Bonus",
+   "reward_type": "cash",
+   "reward_value": 300,
+   "regions": [
+    "UT"
+   ],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/ut-cyprus-credit-union-300-checking-bonus/",
+   "published": "2026-12-07",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
+  },
+  {
+   "id": "moomoo-brokerage-bonus-up-to-1000-with-50000-deposit-more",
+   "category": "bank",
+   "institution": "MooMoo Brokerage Signup Bonus",
+   "title": "MooMoo Brokerage Signup Bonus: Up To $1,000 With $100,000 Deposit & Three More Bonuses",
+   "reward_type": "cash",
+   "reward_value": 1000,
+   "regions": [],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/moomoo-brokerage-bonus-up-to-1000-with-50000-deposit-more/",
+   "published": "2026-12-02",
+   "first_seen": "2026-11-03",
+   "last_seen": "2026-12-03"
+  },
+  {
+   "id": "one-finance-review-get-up-to-3-apy-with-direct-deposits-25-signup-offer",
+   "category": "bank",
+   "institution": "OnePay",
+   "title": "OnePay: $50 Referral Bonus For New Users, $200 For Person Referring",
+   "reward_type": "cash",
+   "reward_value": 50,
+   "regions": [],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/one-finance-review-get-up-to-3-apy-with-direct-deposits-25-signup-offer/",
+   "published": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
+  },
+  {
+   "id": "affinity-federal-credit-union-350-checking-bonus",
+   "category": "bank",
+   "institution": "Affinity Federal Credit Union",
+   "title": "Affinity Federal Credit Union $350 Checking Bonus",
+   "reward_type": "cash",
+   "reward_value": 350,
+   "regions": [],
+   "expired": true,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/affinity-federal-credit-union-350-checking-bonus/",
+   "published": "2026-12-01",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
+  },
+  {
+   "id": "best-bank-account-bonuses",
+   "category": "bank",
+   "institution": "Best Bank Account Bonuses For December, 2026",
+   "title": "Best Bank Account Bonuses For December, 2026",
+   "reward_type": "cash",
+   "reward_value": null,
+   "regions": [],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/best-bank-account-bonuses/",
+   "published": "2026-11-30",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
+  },
+  {
+   "id": "ny-cornerstone-community-federal-credit-union-250-checking-bonus",
+   "category": "bank",
+   "institution": "Cornerstone Community Federal Credit Union",
+   "title": "Cornerstone Community Federal Credit Union $250 Checking Bonus",
+   "reward_type": "cash",
+   "reward_value": 250,
+   "regions": [
+    "NY"
+   ],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/ny-cornerstone-community-federal-credit-union-250-checking-bonus/",
+   "published": "2026-11-29",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
+  },
+  {
    "id": "wa-or-id-in-branch-columbia-bank-300-checking-bonus",
    "category": "bank",
    "institution": "Columbia Bank",
@@ -44,14 +176,31 @@
    "reward_type": "cash",
    "reward_value": 500,
    "regions": [
-    "CA"
+    "CA",
+    "CO",
+    "UT"
    ],
    "expired": false,
    "is_offer": true,
    "url": "https://www.doctorofcredit.com/wa-or-id-in-branch-columbia-bank-300-checking-bonus/",
    "published": "2026-11-28",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-27"
+   "last_seen": "2026-12-03"
+  },
+  {
+   "id": "ymmv-current-100-bonus-for-existing-customers-with-promo-code-return100",
+   "category": "bank",
+   "institution": "Current",
+   "title": "Current: $100 Bonus For Existing Customers With Promo Code RETURN100",
+   "reward_type": "cash",
+   "reward_value": 100,
+   "regions": [],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/ymmv-current-100-bonus-for-existing-customers-with-promo-code-return100/",
+   "published": "2026-11-28",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
   },
   {
    "id": "amazon-save-on-giftcards-for-uber-lyft-zift-choice-hotels-com-amtrak-inkind-many-more",
@@ -126,7 +275,7 @@
    "url": "https://www.doctorofcredit.com/spruce-money-fintech-100-referral-bonus/",
    "published": "2026-11-27",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-27"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "binance-earn-10-150-in-crypto-for-depositing-100-1000",
@@ -141,7 +290,7 @@
    "url": "https://www.doctorofcredit.com/binance-earn-10-150-in-crypto-for-depositing-100-1000/",
    "published": "2026-11-26",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-27"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "giftcards-com-get-bonus-10-giftcard-with-100-giftcard-purchase-visa-mastercard-disney-ulta-kohls-more",
@@ -186,7 +335,7 @@
    "url": "https://www.doctorofcredit.com/citigold-making-changes-to-200-400-annual-subscription-benefit-spotify-hulu-to-be-removed-chatgpt-added/",
    "published": "2026-11-24",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-27"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "fifth-third-200-checking-bonus-fl-ga-il-ky-mi-nc-oh-tn-wv",
@@ -217,7 +366,7 @@
    "url": "https://www.doctorofcredit.com/fifth-third-200-checking-bonus-fl-ga-il-ky-mi-nc-oh-tn-wv/",
    "published": "2026-11-24",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-27"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "newegg-com-save-on-albertsons-southwest-giftcards-5-9",
@@ -262,7 +411,7 @@
    "url": "https://www.doctorofcredit.com/targeted-lendingclub-level-up-200-checking-bonus/",
    "published": "2026-11-24",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-27"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "ca-only-keypoint-credit-union-200-checking-bonus",
@@ -1081,21 +1230,6 @@
    "published": "2026-11-03",
    "first_seen": "2026-11-04",
    "last_seen": "2026-11-09"
-  },
-  {
-   "id": "moomoo-brokerage-bonus-up-to-1000-with-50000-deposit-more",
-   "category": "bank",
-   "institution": "MooMoo Brokerage Bonus",
-   "title": "MooMoo Brokerage Bonus: Up To $1,000 With $100,000 Deposit & Three More Bonuses",
-   "reward_type": "cash",
-   "reward_value": 1000,
-   "regions": [],
-   "expired": false,
-   "is_offer": true,
-   "url": "https://www.doctorofcredit.com/moomoo-brokerage-bonus-up-to-1000-with-50000-deposit-more/",
-   "published": "2026-11-03",
-   "first_seen": "2026-11-03",
-   "last_seen": "2026-11-07"
   },
   {
    "id": "select-unknown-states-2ufi-300-business-checking-bonus",
