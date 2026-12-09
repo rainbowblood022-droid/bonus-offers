@@ -28,7 +28,7 @@
   }
  ],
  "updated": {
-  "bank": "2026-12-03",
+  "bank": "2026-12-09",
   "credit_card": "2026-12-08",
   "brokerage": "2026-12-08",
   "debit_card": "2026-12-06",
@@ -36,6 +36,21 @@
   "gift_card": "2026-12-04"
  },
  "offers": [
+  {
+   "id": "ally-bank-300-checking-bonus-get300",
+   "category": "bank",
+   "institution": "Ally Bank",
+   "title": "Ally Bank $300 Checking Bonus (Ends 12/10)",
+   "reward_type": "cash",
+   "reward_value": 300,
+   "regions": [],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/ally-bank-300-checking-bonus-get300/",
+   "published": "2026-12-08",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
   {
    "id": "mo-ks-il-ok-co-commerce-bank-1000-checking-bonus",
    "category": "bank",
@@ -55,7 +70,22 @@
    "url": "https://www.doctorofcredit.com/mo-ks-il-ok-co-commerce-bank-1000-checking-bonus/",
    "published": "2026-12-08",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "rakuten-alliant-credit-union-100-10000-checking-bonus",
+   "category": "bank",
+   "institution": "Alliant Credit Union",
+   "title": "Alliant Credit Union $200-$350 Checking Bonus",
+   "reward_type": "cash",
+   "reward_value": 350,
+   "regions": [],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/rakuten-alliant-credit-union-100-10000-checking-bonus/",
+   "published": "2026-12-07",
+   "first_seen": "2026-11-20",
+   "last_seen": "2026-12-09"
   },
   {
    "id": "ca-only-san-mateo-credit-union-100-checking-bonus-direct-deposit-not-required",
@@ -70,9 +100,9 @@
    "expired": false,
    "is_offer": true,
    "url": "https://www.doctorofcredit.com/ca-only-san-mateo-credit-union-100-checking-bonus-direct-deposit-not-required/",
-   "published": "2026-12-07",
+   "published": "2026-12-06",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-09"
   },
   {
    "id": "ut-cyprus-credit-union-300-checking-bonus",
@@ -87,9 +117,9 @@
    "expired": false,
    "is_offer": true,
    "url": "https://www.doctorofcredit.com/ut-cyprus-credit-union-300-checking-bonus/",
-   "published": "2026-12-07",
+   "published": "2026-12-06",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-09"
   },
   {
    "id": "capital-one-offers-18-back-at-cvs-10-back-at-walgreens",
@@ -119,7 +149,7 @@
    "url": "https://www.doctorofcredit.com/moomoo-brokerage-bonus-up-to-1000-with-50000-deposit-more/",
    "published": "2026-12-02",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-09"
   },
   {
    "id": "one-finance-review-get-up-to-3-apy-with-direct-deposits-25-signup-offer",
@@ -134,7 +164,7 @@
    "url": "https://www.doctorofcredit.com/one-finance-review-get-up-to-3-apy-with-direct-deposits-25-signup-offer/",
    "published": "2026-12-02",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-09"
   },
   {
    "id": "9-27-10-3-shoprite-buy-150-visa-mc-giftcard-get-20-shopping-voucher",
@@ -164,7 +194,7 @@
    "url": "https://www.doctorofcredit.com/affinity-federal-credit-union-350-checking-bonus/",
    "published": "2026-12-01",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-09"
   },
   {
    "id": "best-bank-account-bonuses",
@@ -179,7 +209,7 @@
    "url": "https://www.doctorofcredit.com/best-bank-account-bonuses/",
    "published": "2026-11-30",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-09"
   },
   {
    "id": "bjs-wholesale-100-doordash-p-giftcard-for-79-99-limit-3",
@@ -271,7 +301,7 @@
    "url": "https://www.doctorofcredit.com/ny-cornerstone-community-federal-credit-union-250-checking-bonus/",
    "published": "2026-11-29",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-09"
   },
   {
    "id": "wa-or-id-in-branch-columbia-bank-300-checking-bonus",
@@ -290,7 +320,7 @@
    "url": "https://www.doctorofcredit.com/wa-or-id-in-branch-columbia-bank-300-checking-bonus/",
    "published": "2026-11-28",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-09"
   },
   {
    "id": "ymmv-current-100-bonus-for-existing-customers-with-promo-code-return100",
@@ -305,7 +335,7 @@
    "url": "https://www.doctorofcredit.com/ymmv-current-100-bonus-for-existing-customers-with-promo-code-return100/",
    "published": "2026-11-28",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-09"
   },
   {
    "id": "amazon-save-on-giftcards-for-uber-lyft-zift-choice-hotels-com-amtrak-inkind-many-more",
@@ -380,7 +410,7 @@
    "url": "https://www.doctorofcredit.com/spruce-money-fintech-100-referral-bonus/",
    "published": "2026-11-27",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-09"
   },
   {
    "id": "binance-earn-10-150-in-crypto-for-depositing-100-1000",
@@ -395,7 +425,7 @@
    "url": "https://www.doctorofcredit.com/binance-earn-10-150-in-crypto-for-depositing-100-1000/",
    "published": "2026-11-26",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-09"
   },
   {
    "id": "giftcards-com-get-bonus-10-giftcard-with-100-giftcard-purchase-visa-mastercard-disney-ulta-kohls-more",
@@ -471,7 +501,7 @@
    "url": "https://www.doctorofcredit.com/fifth-third-200-checking-bonus-fl-ga-il-ky-mi-nc-oh-tn-wv/",
    "published": "2026-11-24",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-09"
   },
   {
    "id": "newegg-com-save-on-albertsons-southwest-giftcards-5-9",
@@ -749,21 +779,6 @@
    "published": "2026-11-18",
    "first_seen": "2026-11-19",
    "last_seen": "2026-11-28"
-  },
-  {
-   "id": "rakuten-alliant-credit-union-100-10000-checking-bonus",
-   "category": "bank",
-   "institution": "Alliant Credit Union",
-   "title": "Alliant Credit Union $200 Checking Bonus",
-   "reward_type": "cash",
-   "reward_value": 200,
-   "regions": [],
-   "expired": false,
-   "is_offer": true,
-   "url": "https://www.doctorofcredit.com/rakuten-alliant-credit-union-100-10000-checking-bonus/",
-   "published": "2026-11-17",
-   "first_seen": "2026-11-20",
-   "last_seen": "2026-11-26"
   },
   {
    "id": "united-mpx-app-restricts-gift-card-purchases-to-premier-members-cardholders",
