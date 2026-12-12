@@ -33,7 +33,7 @@
   "brokerage": "2026-12-08",
   "debit_card": "2026-12-06",
   "freebie": "2026-12-09",
-  "gift_card": "2026-12-11"
+  "gift_card": "2026-12-12"
  },
  "offers": [
   {
@@ -49,7 +49,7 @@
    "url": "https://www.doctorofcredit.com/12-11-dollar-general-15-off-giftcards-for-starbucks-mcdonalds-ulta-more/",
    "published": "2026-12-11",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "ky-only-transcend-credit-union-200-checking-bonus",
@@ -111,7 +111,7 @@
    "url": "https://www.doctorofcredit.com/amex-offers-5-off-25-starbucks-egiftcard/",
    "published": "2026-12-10",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "raisin-up-to-200-savings-bonus-referral-savebetter",
@@ -192,7 +192,7 @@
    "url": "https://www.doctorofcredit.com/citi-offers-5-off-25-starbucks-egiftcard-can-be-done-3-times/",
    "published": "2026-12-08",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "mo-ks-il-ok-co-commerce-bank-1000-checking-bonus",
@@ -223,12 +223,12 @@
    "reward_type": "cash",
    "reward_value": 15,
    "regions": [],
-   "expired": false,
+   "expired": true,
    "is_offer": true,
    "url": "https://www.doctorofcredit.com/perfectgift-com-10-off-giftcards-up-to-15-discount-visa-target-hd-lowes-instacart-uber-more/",
    "published": "2026-12-08",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "bestbuy-com-100-instacart-egiftcard-for-85-limit-2",
@@ -243,7 +243,7 @@
    "url": "https://www.doctorofcredit.com/bestbuy-com-100-instacart-egiftcard-for-85-limit-2/",
    "published": "2026-12-07",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "rakuten-alliant-credit-union-100-10000-checking-bonus",
@@ -290,7 +290,7 @@
    "url": "https://www.doctorofcredit.com/google-play-app-save-on-giftcards-for-starbucks-instacart-home-depot-lowes-uber-lyft-doordash-st-tarbucks-uber-chipotle-more/",
    "published": "2026-12-06",
    "first_seen": "2026-11-01",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "panera-bread-get-10-bonus-card-for-every-50-in-giftcards-purchased-11-9-12-31",
@@ -305,7 +305,7 @@
    "url": "https://www.doctorofcredit.com/panera-bread-get-10-bonus-card-for-every-50-in-giftcards-purchased-11-9-12-31/",
    "published": "2026-12-06",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "ut-cyprus-credit-union-300-checking-bonus",
@@ -337,7 +337,7 @@
    "url": "https://www.doctorofcredit.com/today-only-12-4-15-off-doordash-giftcards/",
    "published": "2026-12-04",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "capital-one-offers-18-back-at-cvs-10-back-at-walgreens",
@@ -352,7 +352,7 @@
    "url": "https://www.doctorofcredit.com/capital-one-offers-18-back-at-cvs-10-back-at-walgreens/",
    "published": "2026-12-03",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "moomoo-brokerage-bonus-up-to-1000-with-50000-deposit-more",
@@ -397,7 +397,7 @@
    "url": "https://www.doctorofcredit.com/9-27-10-3-shoprite-buy-150-visa-mc-giftcard-get-20-shopping-voucher/",
    "published": "2026-12-01",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "affinity-federal-credit-union-350-checking-bonus",
@@ -442,7 +442,7 @@
    "url": "https://www.doctorofcredit.com/bjs-wholesale-100-doordash-p-giftcard-for-79-99-limit-3/",
    "published": "2026-11-30",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "citi-thankyou-points-10-off-select-giftcards-one4all-doordash-inkind-more",
@@ -457,7 +457,7 @@
    "url": "https://www.doctorofcredit.com/citi-thankyou-points-10-off-select-giftcards-one4all-doordash-inkind-more/",
    "published": "2026-11-30",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "rakuten-get-15x-back-on-on-me-gift-cards-choice-giftcard-for-costco-apple-target-dozens-more-top-brands",
@@ -472,7 +472,7 @@
    "url": "https://www.doctorofcredit.com/rakuten-get-15x-back-on-on-me-gift-cards-choice-giftcard-for-costco-apple-target-dozens-more-top-brands/",
    "published": "2026-11-30",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "costco-com-100-netflix-egiftcard-for-89-99-limit-2",
@@ -487,7 +487,7 @@
    "url": "https://www.doctorofcredit.com/costco-com-100-netflix-egiftcard-for-89-99-limit-2/",
    "published": "2026-11-29",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "cvs-get-20-extrabucks-when-you-spend-100-on-select-gift-cards-zillions-chipotle-doordash-more",
@@ -502,7 +502,7 @@
    "url": "https://www.doctorofcredit.com/cvs-get-20-extrabucks-when-you-spend-100-on-select-gift-cards-zillions-chipotle-doordash-more/",
    "published": "2026-11-29",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "ny-cornerstone-community-federal-credit-union-250-checking-bonus",
