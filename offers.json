@@ -28,7 +28,7 @@
   }
  ],
  "updated": {
-  "bank": "2026-12-10",
+  "bank": "2026-12-14",
   "credit_card": "2026-12-12",
   "brokerage": "2026-12-13",
   "debit_card": "2026-12-06",
@@ -36,6 +36,121 @@
   "gift_card": "2026-12-12"
  },
  "offers": [
+  {
+   "id": "ca-compass-community-credit-union-500-business-checking-bonus",
+   "category": "bank",
+   "institution": "Compass Community Credit Union",
+   "title": "Compass Community Credit Union $500 Business Checking Bonus",
+   "reward_type": "cash",
+   "reward_value": 500,
+   "regions": [
+    "CA"
+   ],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/ca-compass-community-credit-union-500-business-checking-bonus/",
+   "published": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14"
+  },
+  {
+   "id": "ia-in-branch-only-availa-bank-250-checking-bonus",
+   "category": "bank",
+   "institution": "Availa Bank",
+   "title": "Availa Bank $250 Checking Bonus",
+   "reward_type": "cash",
+   "reward_value": 250,
+   "regions": [
+    "IA"
+   ],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/ia-in-branch-only-availa-bank-250-checking-bonus/",
+   "published": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14"
+  },
+  {
+   "id": "ia-ne-arbor-bank-500-business-checking-bonus",
+   "category": "bank",
+   "institution": "Arbor Bank",
+   "title": "Arbor Bank $500 Business Checking Bonus",
+   "reward_type": "cash",
+   "reward_value": 500,
+   "regions": [
+    "IA",
+    "NE"
+   ],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/ia-ne-arbor-bank-500-business-checking-bonus/",
+   "published": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14"
+  },
+  {
+   "id": "ny-cornerstone-community-federal-credit-union-250-checking-bonus",
+   "category": "bank",
+   "institution": "Cornerstone Community Federal Credit Union",
+   "title": "Cornerstone Community Federal Credit Union $250 Checking Bonus",
+   "reward_type": "cash",
+   "reward_value": 250,
+   "regions": [
+    "NY"
+   ],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/ny-cornerstone-community-federal-credit-union-250-checking-bonus/",
+   "published": "2026-12-12",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-14"
+  },
+  {
+   "id": "swagbucks-signup-for-sofi-invest-get-75-bonus-100-deposit-required",
+   "category": "bank",
+   "institution": "Rakuten",
+   "title": "Rakuten: Signup For SoFi Invest & Get $150/15,000 MR Points",
+   "reward_type": "points",
+   "reward_value": 15000,
+   "regions": [],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/swagbucks-signup-for-sofi-invest-get-75-bonus-100-deposit-required/",
+   "published": "2026-12-12",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14"
+  },
+  {
+   "id": "unknown-location-restrictions-keybank-200-checking-bonus",
+   "category": "bank",
+   "institution": "Keybank",
+   "title": "Keybank $300/$500 Checking Bonus",
+   "reward_type": "cash",
+   "reward_value": 500,
+   "regions": [
+    "AK",
+    "CO",
+    "CT",
+    "ID",
+    "IN",
+    "MA",
+    "ME",
+    "MI",
+    "NY",
+    "OH",
+    "OR",
+    "PA",
+    "UT",
+    "VT",
+    "WA"
+   ],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/unknown-location-restrictions-keybank-200-checking-bonus/",
+   "published": "2026-12-12",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14"
+  },
   {
    "id": "12-11-dollar-general-15-off-giftcards-for-starbucks-mcdonalds-ulta-more",
    "category": "gift_card",
@@ -66,7 +181,7 @@
    "url": "https://www.doctorofcredit.com/ky-only-transcend-credit-union-200-checking-bonus/",
    "published": "2026-12-11",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "airwallex-sign-up-get-250-via-shopback-after-first-transaction-global-business-banking-platform",
@@ -81,7 +196,7 @@
    "url": "https://www.doctorofcredit.com/airwallex-sign-up-get-250-via-shopback-after-first-transaction-global-business-banking-platform/",
    "published": "2026-12-10",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "ally-invest-2-ira-transfer-match-5k-bonus-limit",
@@ -96,7 +211,7 @@
    "url": "https://www.doctorofcredit.com/ally-invest-2-ira-transfer-match-5k-bonus-limit/",
    "published": "2026-12-10",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "amex-offers-5-off-25-starbucks-egiftcard",
@@ -126,7 +241,7 @@
    "url": "https://www.doctorofcredit.com/raisin-up-to-200-savings-bonus-referral-savebetter/",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "sc-nc-ga-tn-va-sharonview-federal-credit-100-referral-checking-bonus",
@@ -147,7 +262,7 @@
    "url": "https://www.doctorofcredit.com/sc-nc-ga-tn-va-sharonview-federal-credit-100-referral-checking-bonus/",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "vystar-credit-union-sharonview-federal-credit-union-announce-merger",
@@ -162,7 +277,7 @@
    "url": "https://www.doctorofcredit.com/vystar-credit-union-sharonview-federal-credit-union-announce-merger/",
    "published": "2026-12-09",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "ally-bank-300-checking-bonus-get300",
@@ -172,12 +287,12 @@
    "reward_type": "cash",
    "reward_value": 300,
    "regions": [],
-   "expired": false,
+   "expired": true,
    "is_offer": true,
    "url": "https://www.doctorofcredit.com/ally-bank-300-checking-bonus-get300/",
    "published": "2026-12-08",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "citi-offers-5-off-25-starbucks-egiftcard-can-be-done-3-times",
@@ -213,7 +328,7 @@
    "url": "https://www.doctorofcredit.com/mo-ks-il-ok-co-commerce-bank-1000-checking-bonus/",
    "published": "2026-12-08",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "perfectgift-com-10-off-giftcards-up-to-15-discount-visa-target-hd-lowes-instacart-uber-more",
@@ -258,7 +373,7 @@
    "url": "https://www.doctorofcredit.com/rakuten-alliant-credit-union-100-10000-checking-bonus/",
    "published": "2026-12-07",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-14"
   },
   {
    "id": "ca-only-san-mateo-credit-union-100-checking-bonus-direct-deposit-not-required",
@@ -503,23 +618,6 @@
    "published": "2026-11-29",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-12"
-  },
-  {
-   "id": "ny-cornerstone-community-federal-credit-union-250-checking-bonus",
-   "category": "bank",
-   "institution": "Cornerstone Community Federal Credit Union",
-   "title": "Cornerstone Community Federal Credit Union $250 Checking Bonus",
-   "reward_type": "cash",
-   "reward_value": 250,
-   "regions": [
-    "NY"
-   ],
-   "expired": false,
-   "is_offer": true,
-   "url": "https://www.doctorofcredit.com/ny-cornerstone-community-federal-credit-union-250-checking-bonus/",
-   "published": "2026-11-29",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09"
   },
   {
    "id": "wa-or-id-in-branch-columbia-bank-300-checking-bonus",
