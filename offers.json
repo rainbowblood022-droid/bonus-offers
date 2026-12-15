@@ -28,7 +28,7 @@
   }
  ],
  "updated": {
-  "bank": "2026-12-14",
+  "bank": "2026-12-15",
   "credit_card": "2026-12-12",
   "brokerage": "2026-12-13",
   "debit_card": "2026-12-06",
@@ -36,6 +36,153 @@
   "gift_card": "2026-12-14"
  },
  "offers": [
+  {
+   "id": "ct-select-counties-in-ny-only-newtown-savings-bank-nsb-500-business-checking-bonus",
+   "category": "bank",
+   "institution": "Newtown Savings Bank (NSB)",
+   "title": "Newtown Savings Bank (NSB) $500 Business Checking Bonus",
+   "reward_type": "cash",
+   "reward_value": 500,
+   "regions": [
+    "CT",
+    "NY"
+   ],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/ct-select-counties-in-ny-only-newtown-savings-bank-nsb-500-business-checking-bonus/",
+   "published": "2026-12-20",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ma-fidelity-bank-up-to-250-checking-bonus",
+   "category": "bank",
+   "institution": "Fidelity Bank",
+   "title": "Fidelity Bank Up To $350 Checking Bonus + $250 Savings Bonus",
+   "reward_type": "cash",
+   "reward_value": 350,
+   "regions": [
+    "MA",
+    "NH"
+   ],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/ma-fidelity-bank-up-to-250-checking-bonus/",
+   "published": "2026-12-20",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "tx-only-tdecu-100-checking-bonus",
+   "category": "bank",
+   "institution": "TDECU",
+   "title": "TDECU $400 Checking Bonus",
+   "reward_type": "cash",
+   "reward_value": 400,
+   "regions": [
+    "TX"
+   ],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/tx-only-tdecu-100-checking-bonus/",
+   "published": "2026-12-20",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "high-interest-savings-to-get",
+   "category": "bank",
+   "institution": "Best High Yield Savings Accounts",
+   "title": "Best High Yield Savings Accounts  – up to 5.00% APY",
+   "reward_type": "cash",
+   "reward_value": null,
+   "regions": [],
+   "expired": false,
+   "is_offer": false,
+   "url": "https://www.doctorofcredit.com/high-interest-savings-to-get/",
+   "published": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "highbeam-fintech-up-to-200-1000-bonus-requires-1m-30m-revenue",
+   "category": "bank",
+   "institution": "Highbeam (FinTech)",
+   "title": "Highbeam (FinTech) Up To $200-$1,000 Bonus (Requires $1M – $30M Revenue)",
+   "reward_type": "cash",
+   "reward_value": 1000,
+   "regions": [],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/highbeam-fintech-up-to-200-1000-bonus-requires-1m-30m-revenue/",
+   "published": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "in-branch-only-penfed-credit-union-400-checking-bonus",
+   "category": "bank",
+   "institution": "PenFed Credit Union",
+   "title": "PenFed Credit Union $400 Checking Bonus",
+   "reward_type": "cash",
+   "reward_value": 400,
+   "regions": [],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/in-branch-only-penfed-credit-union-400-checking-bonus/",
+   "published": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ma-only-cape-cod-5-up-to-250-checking-bonus",
+   "category": "bank",
+   "institution": "Cape Cod 5",
+   "title": "Cape Cod 5 Up To $350 Checking & $250 Savings Bonus",
+   "reward_type": "cash",
+   "reward_value": 350,
+   "regions": [
+    "MA"
+   ],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/ma-only-cape-cod-5-up-to-250-checking-bonus/",
+   "published": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "rakuten-alliant-credit-union-100-10000-checking-bonus",
+   "category": "bank",
+   "institution": "Alliant Credit Union",
+   "title": "Alliant Credit Union $100-$400 Checking Bonus",
+   "reward_type": "cash",
+   "reward_value": 400,
+   "regions": [],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/rakuten-alliant-credit-union-100-10000-checking-bonus/",
+   "published": "2026-12-14",
+   "first_seen": "2026-11-20",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "wa-only-kitsap-credit-union-330-checking-bonus",
+   "category": "bank",
+   "institution": "Kitsap Credit Union",
+   "title": "Kitsap Credit Union $500 Checking Bonus",
+   "reward_type": "cash",
+   "reward_value": 500,
+   "regions": [
+    "WA"
+   ],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/wa-only-kitsap-credit-union-330-checking-bonus/",
+   "published": "2026-12-14",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
   {
    "id": "ca-compass-community-credit-union-500-business-checking-bonus",
    "category": "bank",
@@ -51,7 +198,24 @@
    "url": "https://www.doctorofcredit.com/ca-compass-community-credit-union-500-business-checking-bonus/",
    "published": "2026-12-13",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "fl-only-velocity-community-credit-union-400-checking-bonus",
+   "category": "bank",
+   "institution": "Velocity Community Credit Union",
+   "title": "Velocity Community Credit Union $400 Checking Bonus",
+   "reward_type": "cash",
+   "reward_value": 400,
+   "regions": [
+    "FL"
+   ],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/fl-only-velocity-community-credit-union-400-checking-bonus/",
+   "published": "2026-12-13",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ia-in-branch-only-availa-bank-250-checking-bonus",
@@ -68,7 +232,7 @@
    "url": "https://www.doctorofcredit.com/ia-in-branch-only-availa-bank-250-checking-bonus/",
    "published": "2026-12-13",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ia-ne-arbor-bank-500-business-checking-bonus",
@@ -86,7 +250,7 @@
    "url": "https://www.doctorofcredit.com/ia-ne-arbor-bank-500-business-checking-bonus/",
    "published": "2026-12-13",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ny-cornerstone-community-federal-credit-union-250-checking-bonus",
@@ -118,7 +282,7 @@
    "url": "https://www.doctorofcredit.com/swagbucks-signup-for-sofi-invest-get-75-bonus-100-deposit-required/",
    "published": "2026-12-12",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "id": "unknown-location-restrictions-keybank-200-checking-bonus",
@@ -149,7 +313,7 @@
    "url": "https://www.doctorofcredit.com/unknown-location-restrictions-keybank-200-checking-bonus/",
    "published": "2026-12-12",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "id": "12-11-dollar-general-15-off-giftcards-for-starbucks-mcdonalds-ulta-more",
@@ -358,21 +522,6 @@
    "url": "https://www.doctorofcredit.com/bestbuy-com-100-instacart-egiftcard-for-85-limit-2/",
    "published": "2026-12-07",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-14"
-  },
-  {
-   "id": "rakuten-alliant-credit-union-100-10000-checking-bonus",
-   "category": "bank",
-   "institution": "Alliant Credit Union",
-   "title": "Alliant Credit Union $200-$350 Checking Bonus",
-   "reward_type": "cash",
-   "reward_value": 350,
-   "regions": [],
-   "expired": false,
-   "is_offer": true,
-   "url": "https://www.doctorofcredit.com/rakuten-alliant-credit-union-100-10000-checking-bonus/",
-   "published": "2026-12-07",
-   "first_seen": "2026-11-20",
    "last_seen": "2026-12-14"
   },
   {
