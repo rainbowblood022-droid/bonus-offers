@@ -90,6 +90,51 @@
    "last_seen": "2026-12-17"
   },
   {
+   "id": "cit-bank-35-apy-boost-for-6-months-new-existing-customers-code-citboost",
+   "category": "bank",
+   "institution": "CIT Bank .85% APY Boost For 6 Months",
+   "title": "CIT Bank .85% APY Boost For 6 Months – New & Existing Customers (Code BOOST60) [4.6% Total APY]",
+   "reward_type": "cash",
+   "reward_value": null,
+   "regions": [],
+   "expired": false,
+   "is_offer": false,
+   "url": "https://www.doctorofcredit.com/cit-bank-35-apy-boost-for-6-months-new-existing-customers-code-citboost/",
+   "published": "2026-12-16",
+   "first_seen": "2026-11-04",
+   "last_seen": "2026-12-17"
+  },
+  {
+   "id": "coinbase-brokerage-3-transfer-match-on-up-to-100000-5-with-preferred-membership",
+   "category": "bank",
+   "institution": "Coinbase Brokerage",
+   "title": "Coinbase Brokerage: 3% Transfer Match On Up To $100,000 (5% With Preferred Membership)",
+   "reward_type": "cash",
+   "reward_value": 100000,
+   "regions": [],
+   "expired": false,
+   "is_offer": false,
+   "url": "https://www.doctorofcredit.com/coinbase-brokerage-3-transfer-match-on-up-to-100000-5-with-preferred-membership/",
+   "published": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
+  },
+  {
+   "id": "x-money-review-6-apy-300-bonus-3-back-on-debit-card-purchases",
+   "category": "bank",
+   "institution": "X Money",
+   "title": "X Money Review – 6% APY/$300 Bonus & 3% Back On Debit Card Purchases",
+   "reward_type": "cash",
+   "reward_value": 300,
+   "regions": [],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/x-money-review-6-apy-300-bonus-3-back-on-debit-card-purchases/",
+   "published": "2026-12-16",
+   "first_seen": "2026-11-01",
+   "last_seen": "2026-12-17"
+  },
+  {
    "id": "high-interest-savings-to-get",
    "category": "bank",
    "institution": "Best High Yield Savings Accounts",
@@ -1757,21 +1802,6 @@
    "last_seen": "2026-11-09"
   },
   {
-   "id": "cit-bank-35-apy-boost-for-6-months-new-existing-customers-code-citboost",
-   "category": "bank",
-   "institution": "CIT Bank .6% APY Boost For 6 Months",
-   "title": "CIT Bank .6% APY Boost For 6 Months – New & Existing Customers (Code BOOST60)",
-   "reward_type": "cash",
-   "reward_value": null,
-   "regions": [],
-   "expired": false,
-   "is_offer": false,
-   "url": "https://www.doctorofcredit.com/cit-bank-35-apy-boost-for-6-months-new-existing-customers-code-citboost/",
-   "published": "2026-11-03",
-   "first_seen": "2026-11-04",
-   "last_seen": "2026-11-09"
-  },
-  {
    "id": "select-unknown-states-2ufi-300-business-checking-bonus",
    "category": "bank",
    "institution": "2UFI",
@@ -1976,21 +2006,6 @@
    "published": "2026-10-31",
    "first_seen": "2026-11-01",
    "last_seen": "2026-11-04"
-  },
-  {
-   "id": "x-money-review-6-apy-300-bonus-3-back-on-debit-card-purchases",
-   "category": "bank",
-   "institution": "X Money",
-   "title": "X Money Review – 6% APY/$300 Bonus & 3% Back On Debit Card Purchases",
-   "reward_type": "cash",
-   "reward_value": 300,
-   "regions": [],
-   "expired": false,
-   "is_offer": true,
-   "url": "https://www.doctorofcredit.com/x-money-review-6-apy-300-bonus-3-back-on-debit-card-purchases/",
-   "published": "2026-10-31",
-   "first_seen": "2026-11-01",
-   "last_seen": "2026-11-05"
   },
   {
    "id": "citi-300-checking-bonus",
