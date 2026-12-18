@@ -33,7 +33,7 @@
   "brokerage": "2026-12-18",
   "debit_card": "2026-12-17",
   "freebie": "2026-12-17",
-  "gift_card": "2026-12-14"
+  "gift_card": "2026-12-18"
  },
  "offers": [
   {
@@ -90,6 +90,36 @@
    "last_seen": "2026-12-17"
   },
   {
+   "id": "doordash-save-15-off-many-egiftcard-brands-starbucks-zift-amazon-lowes-doordash-walgreens-outback-and-many-more",
+   "category": "gift_card",
+   "institution": "DoorDash DashPass Members",
+   "title": "DoorDash DashPass Members: 20% Off Starbucks, Petsmart, Google, Ulta & More Giftcards",
+   "reward_type": "cash",
+   "reward_value": null,
+   "regions": [],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/doordash-save-15-off-many-egiftcard-brands-starbucks-zift-amazon-lowes-doordash-walgreens-outback-and-many-more/",
+   "published": "2026-12-17",
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-12-18"
+  },
+  {
+   "id": "capital-one-offers-18-back-at-cvs-10-back-at-walgreens",
+   "category": "gift_card",
+   "institution": "Capital One",
+   "title": "Capital One Offers: 10%-21% Back at Popular Stores (CVS, Walgreens, McDonald’s, 7-Eleven & More)",
+   "reward_type": "cash",
+   "reward_value": null,
+   "regions": [],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/capital-one-offers-18-back-at-cvs-10-back-at-walgreens/",
+   "published": "2026-12-16",
+   "first_seen": "2026-11-18",
+   "last_seen": "2026-12-18"
+  },
+  {
    "id": "cit-bank-35-apy-boost-for-6-months-new-existing-customers-code-citboost",
    "category": "bank",
    "institution": "CIT Bank .85% APY Boost For 6 Months",
@@ -120,6 +150,21 @@
    "last_seen": "2026-12-17"
   },
   {
+   "id": "google-play-app-save-on-giftcards-for-starbucks-instacart-home-depot-lowes-uber-lyft-doordash-st-tarbucks-uber-chipotle-",
+   "category": "gift_card",
+   "institution": "Google Play App",
+   "title": "Google Play App: Save on Giftcards For Home Depot, Lowe’s, Uber, DoorDash, Disney, Grubhub & More",
+   "reward_type": "cash",
+   "reward_value": null,
+   "regions": [],
+   "expired": false,
+   "is_offer": false,
+   "url": "https://www.doctorofcredit.com/google-play-app-save-on-giftcards-for-starbucks-instacart-home-depot-lowes-uber-lyft-doordash-st-tarbucks-uber-chipotle-more/",
+   "published": "2026-12-16",
+   "first_seen": "2026-11-01",
+   "last_seen": "2026-12-18"
+  },
+  {
    "id": "x-money-review-6-apy-300-bonus-3-back-on-debit-card-purchases",
    "category": "bank",
    "institution": "X Money",
@@ -133,6 +178,51 @@
    "published": "2026-12-16",
    "first_seen": "2026-11-01",
    "last_seen": "2026-12-17"
+  },
+  {
+   "id": "amazon-100-instacart-egiftcard-for-85-limit-5",
+   "category": "gift_card",
+   "institution": "Amazon",
+   "title": "Amazon: $100 Instacart eGiftcard For $85 (Limit 5)",
+   "reward_type": "cash",
+   "reward_value": 100,
+   "regions": [],
+   "expired": false,
+   "is_offer": false,
+   "url": "https://www.doctorofcredit.com/amazon-100-instacart-egiftcard-for-85-limit-5/",
+   "published": "2026-12-15",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
+  },
+  {
+   "id": "amazon-save-on-giftcards-for-starbucks-uber-grubhub-doordash-amtrak-hotels-more",
+   "category": "gift_card",
+   "institution": "Amazon",
+   "title": "Amazon: Save on Giftcards for Starbucks, Uber, Grubhub, DoorDash, Amtrak, Hotels & More",
+   "reward_type": "cash",
+   "reward_value": null,
+   "regions": [],
+   "expired": false,
+   "is_offer": false,
+   "url": "https://www.doctorofcredit.com/amazon-save-on-giftcards-for-starbucks-uber-grubhub-doordash-amtrak-hotels-more/",
+   "published": "2026-12-14",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
+  },
+  {
+   "id": "capital-one-shopping-3-10-back-on-giftcards-com",
+   "category": "gift_card",
+   "institution": "Capital One Shopping/Offers",
+   "title": "Capital One Shopping/Offers: up to 15% Back On Giftcards.com",
+   "reward_type": "cash",
+   "reward_value": null,
+   "regions": [],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/capital-one-shopping-3-10-back-on-giftcards-com/",
+   "published": "2026-12-14",
+   "first_seen": "2026-11-01",
+   "last_seen": "2026-12-18"
   },
   {
    "id": "high-interest-savings-to-get",
@@ -195,6 +285,21 @@
    "published": "2026-12-14",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-17"
+  },
+  {
+   "id": "newegg-100-lowes-egiftcard-for-90-limit-1",
+   "category": "gift_card",
+   "institution": "Newegg",
+   "title": "Newegg: $100 Lowe’s eGiftcard for $90 (Limit 5)",
+   "reward_type": "cash",
+   "reward_value": 100,
+   "regions": [],
+   "expired": true,
+   "is_offer": false,
+   "url": "https://www.doctorofcredit.com/newegg-100-lowes-egiftcard-for-90-limit-1/",
+   "published": "2026-12-14",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
   },
   {
    "id": "rakuten-alliant-credit-union-100-10000-checking-bonus",
@@ -373,7 +478,7 @@
    "url": "https://www.doctorofcredit.com/12-11-dollar-general-15-off-giftcards-for-starbucks-mcdonalds-ulta-more/",
    "published": "2026-12-11",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-18"
   },
   {
    "id": "ky-only-transcend-credit-union-200-checking-bonus",
@@ -435,7 +540,7 @@
    "url": "https://www.doctorofcredit.com/amex-offers-5-off-25-starbucks-egiftcard/",
    "published": "2026-12-10",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-18"
   },
   {
    "id": "raisin-up-to-200-savings-bonus-referral-savebetter",
@@ -516,7 +621,7 @@
    "url": "https://www.doctorofcredit.com/citi-offers-5-off-25-starbucks-egiftcard-can-be-done-3-times/",
    "published": "2026-12-08",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-18"
   },
   {
    "id": "mo-ks-il-ok-co-commerce-bank-1000-checking-bonus",
@@ -552,7 +657,7 @@
    "url": "https://www.doctorofcredit.com/perfectgift-com-10-off-giftcards-up-to-15-discount-visa-target-hd-lowes-instacart-uber-more/",
    "published": "2026-12-08",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-18"
   },
   {
    "id": "bestbuy-com-100-instacart-egiftcard-for-85-limit-2",
@@ -567,7 +672,7 @@
    "url": "https://www.doctorofcredit.com/bestbuy-com-100-instacart-egiftcard-for-85-limit-2/",
    "published": "2026-12-07",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-18"
   },
   {
    "id": "ca-only-san-mateo-credit-union-100-checking-bonus-direct-deposit-not-required",
@@ -587,21 +692,6 @@
    "last_seen": "2026-12-10"
   },
   {
-   "id": "google-play-app-save-on-giftcards-for-starbucks-instacart-home-depot-lowes-uber-lyft-doordash-st-tarbucks-uber-chipotle-",
-   "category": "gift_card",
-   "institution": "Google Play App",
-   "title": "Google Play App: Save on Giftcards For Starbucks, Instacart, Home Depot, Lowe’s, Uber, Lyft, DoorDash, Starbucks, Uber, Chipotle & More",
-   "reward_type": "cash",
-   "reward_value": null,
-   "regions": [],
-   "expired": false,
-   "is_offer": false,
-   "url": "https://www.doctorofcredit.com/google-play-app-save-on-giftcards-for-starbucks-instacart-home-depot-lowes-uber-lyft-doordash-st-tarbucks-uber-chipotle-more/",
-   "published": "2026-12-06",
-   "first_seen": "2026-11-01",
-   "last_seen": "2026-12-14"
-  },
-  {
    "id": "panera-bread-get-10-bonus-card-for-every-50-in-giftcards-purchased-11-9-12-31",
    "category": "gift_card",
    "institution": "Panera Bread",
@@ -614,7 +704,7 @@
    "url": "https://www.doctorofcredit.com/panera-bread-get-10-bonus-card-for-every-50-in-giftcards-purchased-11-9-12-31/",
    "published": "2026-12-06",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-18"
   },
   {
    "id": "ut-cyprus-credit-union-300-checking-bonus",
@@ -646,22 +736,7 @@
    "url": "https://www.doctorofcredit.com/today-only-12-4-15-off-doordash-giftcards/",
    "published": "2026-12-04",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-14"
-  },
-  {
-   "id": "capital-one-offers-18-back-at-cvs-10-back-at-walgreens",
-   "category": "gift_card",
-   "institution": "Capital One",
-   "title": "Capital One Offers: 10% Back at Walgreens, McDonald’s, 7-Eleven & More",
-   "reward_type": "cash",
-   "reward_value": null,
-   "regions": [],
-   "expired": false,
-   "is_offer": true,
-   "url": "https://www.doctorofcredit.com/capital-one-offers-18-back-at-cvs-10-back-at-walgreens/",
-   "published": "2026-12-03",
-   "first_seen": "2026-11-18",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-18"
   },
   {
    "id": "moomoo-brokerage-bonus-up-to-1000-with-50000-deposit-more",
@@ -706,7 +781,7 @@
    "url": "https://www.doctorofcredit.com/9-27-10-3-shoprite-buy-150-visa-mc-giftcard-get-20-shopping-voucher/",
    "published": "2026-12-01",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-18"
   },
   {
    "id": "affinity-federal-credit-union-350-checking-bonus",
@@ -876,21 +951,6 @@
    "published": "2026-11-27",
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-04"
-  },
-  {
-   "id": "doordash-save-15-off-many-egiftcard-brands-starbucks-zift-amazon-lowes-doordash-walgreens-outback-and-many-more",
-   "category": "gift_card",
-   "institution": "DoorDash DashPass Members",
-   "title": "DoorDash DashPass Members: 20% Off DoorDash Giftcard",
-   "reward_type": "cash",
-   "reward_value": null,
-   "regions": [],
-   "expired": true,
-   "is_offer": true,
-   "url": "https://www.doctorofcredit.com/doordash-save-15-off-many-egiftcard-brands-starbucks-zift-amazon-lowes-doordash-walgreens-outback-and-many-more/",
-   "published": "2026-11-27",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-10"
   },
   {
    "id": "spruce-money-fintech-100-referral-bonus",
@@ -1243,21 +1303,6 @@
    "url": "https://www.doctorofcredit.com/11-18-bestbuy-com-buy-100-amazon-home-depot-etc-get-10-bonus-giftcard-stack-with-amex-offer-or-citi-credit/",
    "published": "2026-11-18",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-28"
-  },
-  {
-   "id": "capital-one-shopping-3-10-back-on-giftcards-com",
-   "category": "gift_card",
-   "institution": "Capital One Shopping/Offers",
-   "title": "Capital One Shopping/Offers: Up To 18.5% Back On Giftcards.com",
-   "reward_type": "cash",
-   "reward_value": null,
-   "regions": [],
-   "expired": false,
-   "is_offer": true,
-   "url": "https://www.doctorofcredit.com/capital-one-shopping-3-10-back-on-giftcards-com/",
-   "published": "2026-11-18",
-   "first_seen": "2026-11-01",
    "last_seen": "2026-11-28"
   },
   {
