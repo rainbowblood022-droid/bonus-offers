@@ -90,6 +90,21 @@
    "last_seen": "2026-12-19"
   },
   {
+   "id": "targeted-bank-of-america-750-savings-bonus",
+   "category": "bank",
+   "institution": "Bank of America",
+   "title": "Bank of America $1,000 Savings Bonus",
+   "reward_type": "cash",
+   "reward_value": 1000,
+   "regions": [],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/targeted-bank-of-america-750-savings-bonus/",
+   "published": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  {
    "id": "best-bank-account-bonuses",
    "category": "bank",
    "institution": "Best Bank Account Bonuses For December, 2026",
