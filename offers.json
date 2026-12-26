@@ -33,7 +33,7 @@
   "brokerage": "2026-12-23",
   "debit_card": "2026-12-23",
   "freebie": "2026-12-26",
-  "gift_card": "2026-12-24"
+  "gift_card": "2026-12-26"
  },
  "offers": [
   {
@@ -54,6 +54,36 @@
    "last_seen": "2026-12-26"
   },
   {
+   "id": "giftcards-com-5-off-select-one4all-giftcards",
+   "category": "gift_card",
+   "institution": "Giftcards.com",
+   "title": "Giftcards.com: 5% Off select One4All Giftcards",
+   "reward_type": "cash",
+   "reward_value": null,
+   "regions": [],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/giftcards-com-5-off-select-one4all-giftcards/",
+   "published": "2026-12-24",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "id": "uber-now-sells-third-party-gift-cards-plus-15-off-uber-hotels-com-more",
+   "category": "gift_card",
+   "institution": "Uber Now Sells Third Party Gift Cards (Plus, 15% Off Uber, Hotels.com & More)",
+   "title": "Uber Now Sells Third Party Gift Cards (Plus, 15% Off Uber, Hotels.com & More)",
+   "reward_type": "cash",
+   "reward_value": null,
+   "regions": [],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/uber-now-sells-third-party-gift-cards-plus-15-off-uber-hotels-com-more/",
+   "published": "2026-12-24",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
    "id": "cashstar-5-off-best-buy-egiftcards-max-500-giftcard-purchase",
    "category": "gift_card",
    "institution": "Cashstar",
@@ -61,12 +91,12 @@
    "reward_type": "cash",
    "reward_value": 500,
    "regions": [],
-   "expired": false,
+   "expired": true,
    "is_offer": true,
    "url": "https://www.doctorofcredit.com/cashstar-5-off-best-buy-egiftcards-max-500-giftcard-purchase/",
    "published": "2026-12-23",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "newegg-com-50-starbucks-egiftcard-for-45-limit-1",
@@ -81,7 +111,7 @@
    "url": "https://www.doctorofcredit.com/newegg-com-50-starbucks-egiftcard-for-45-limit-1/",
    "published": "2026-12-23",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "swagbucks-signup-for-sofi-invest-get-75-bonus-100-deposit-required",
@@ -198,7 +228,7 @@
    "url": "https://www.doctorofcredit.com/gfitcards-com-save-on-giftcards-for-starbucks-instacart-home-depot-target-uber-visa/",
    "published": "2026-12-20",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "google-play-app-save-on-giftcards-for-starbucks-instacart-home-depot-lowes-uber-lyft-doordash-st-tarbucks-uber-chipotle-",
@@ -213,7 +243,7 @@
    "url": "https://www.doctorofcredit.com/google-play-app-save-on-giftcards-for-starbucks-instacart-home-depot-lowes-uber-lyft-doordash-st-tarbucks-uber-chipotle-more/",
    "published": "2026-12-20",
    "first_seen": "2026-11-01",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "ia-ne-cobalt-credit-union-1200-checking-bonus",
@@ -471,7 +501,7 @@
    "url": "https://www.doctorofcredit.com/perfectgift-com-10-off-giftcards-up-to-15-discount-visa-target-hd-lowes-instacart-uber-more/",
    "published": "2026-12-18",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "targeted-bank-of-america-750-savings-bonus",
@@ -516,7 +546,7 @@
    "url": "https://www.doctorofcredit.com/doordash-save-15-off-many-egiftcard-brands-starbucks-zift-amazon-lowes-doordash-walgreens-outback-and-many-more/",
    "published": "2026-12-17",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "tradeup-brokerage-bonus-150-8000-for-transfers-deposits-new-existing-customers",
@@ -541,12 +571,12 @@
    "reward_type": "cash",
    "reward_value": null,
    "regions": [],
-   "expired": false,
+   "expired": true,
    "is_offer": true,
    "url": "https://www.doctorofcredit.com/capital-one-offers-18-back-at-cvs-10-back-at-walgreens/",
    "published": "2026-12-16",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "cit-bank-35-apy-boost-for-6-months-new-existing-customers-code-citboost",
@@ -606,7 +636,7 @@
    "url": "https://www.doctorofcredit.com/amazon-100-instacart-egiftcard-for-85-limit-5/",
    "published": "2026-12-15",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "amazon-save-on-giftcards-for-starbucks-uber-grubhub-doordash-amtrak-hotels-more",
@@ -621,7 +651,7 @@
    "url": "https://www.doctorofcredit.com/amazon-save-on-giftcards-for-starbucks-uber-grubhub-doordash-amtrak-hotels-more/",
    "published": "2026-12-14",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "capital-one-shopping-3-10-back-on-giftcards-com",
@@ -636,7 +666,7 @@
    "url": "https://www.doctorofcredit.com/capital-one-shopping-3-10-back-on-giftcards-com/",
    "published": "2026-12-14",
    "first_seen": "2026-11-01",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "high-interest-savings-to-get",
@@ -713,7 +743,7 @@
    "url": "https://www.doctorofcredit.com/newegg-100-lowes-egiftcard-for-90-limit-1/",
    "published": "2026-12-14",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "wa-only-kitsap-credit-union-330-checking-bonus",
@@ -862,7 +892,7 @@
    "url": "https://www.doctorofcredit.com/12-11-dollar-general-15-off-giftcards-for-starbucks-mcdonalds-ulta-more/",
    "published": "2026-12-11",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "ky-only-transcend-credit-union-200-checking-bonus",
@@ -924,7 +954,7 @@
    "url": "https://www.doctorofcredit.com/amex-offers-5-off-25-starbucks-egiftcard/",
    "published": "2026-12-10",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "raisin-up-to-200-savings-bonus-referral-savebetter",
