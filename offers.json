@@ -28,7 +28,7 @@
   }
  ],
  "updated": {
-  "bank": "2026-12-30",
+  "bank": "2026-12-31",
   "credit_card": "2026-12-30",
   "brokerage": "2026-12-31",
   "debit_card": "2026-12-30",
@@ -36,6 +36,87 @@
   "gift_card": "2026-12-26"
  },
  "offers": [
+  {
+   "id": "oh-in-branch-the-union-bank-co-200-checking-bonus",
+   "category": "bank",
+   "institution": "The Union Bank Co",
+   "title": "The Union Bank Co $200 Checking Bonus",
+   "reward_type": "cash",
+   "reward_value": 200,
+   "regions": [
+    "OH"
+   ],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/oh-in-branch-the-union-bank-co-200-checking-bonus/",
+   "published": "2027-01-02",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "id": "affinity-federal-credit-union-350-checking-bonus",
+   "category": "bank",
+   "institution": "Affinity Federal Credit Union",
+   "title": "Affinity Federal Credit Union $350 Checking Bonus",
+   "reward_type": "cash",
+   "reward_value": 350,
+   "regions": [
+    "NJ",
+    "NY",
+    "CT"
+   ],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/affinity-federal-credit-union-350-checking-bonus/",
+   "published": "2026-12-30",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "id": "relay-financial-banking-100-signup-bonus-for-depositing-100",
+   "category": "bank",
+   "institution": "Relay Financial Banking",
+   "title": "Relay Financial Banking $100 Signup Bonus For Depositing $100",
+   "reward_type": "cash",
+   "reward_value": 100,
+   "regions": [],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/relay-financial-banking-100-signup-bonus-for-depositing-100/",
+   "published": "2026-12-30",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "id": "sofi-checking-5000-direct-deposit-required",
+   "category": "bank",
+   "institution": "SoFi Checking & Savings",
+   "title": "SoFi Checking & Savings $400 + $400 Signup Bonus (Nationwide; Requires $5,000 Direct Deposit)",
+   "reward_type": "cash",
+   "reward_value": 400,
+   "regions": [],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/sofi-checking-5000-direct-deposit-required/",
+   "published": "2026-12-30",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "id": "tastytrade-1-5-transfer-bonus-up-to-3000-100-referral-24-month-hold",
+   "category": "bank",
+   "institution": "TastyTrade 1.5% Transfer Bonus",
+   "title": "TastyTrade 1.5% Transfer Bonus: Up To $3,000 & $100 Referral (24 Month Hold)",
+   "reward_type": "cash",
+   "reward_value": 3000,
+   "regions": [],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/tastytrade-1-5-transfer-bonus-up-to-3000-100-referral-24-month-hold/",
+   "published": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31"
+  },
   {
    "id": "must-be-a-member-of-a-christian-ministry-christian-community-credit-union-100-checking-100-savings",
    "category": "bank",
@@ -49,7 +130,24 @@
    "url": "https://www.doctorofcredit.com/must-be-a-member-of-a-christian-ministry-christian-community-credit-union-100-checking-100-savings/",
    "published": "2026-12-29",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
+  },
+  {
+   "id": "pa-only-penn-community-bank-300-business-checking",
+   "category": "bank",
+   "institution": "Penn Community Bank",
+   "title": "Penn Community Bank $500 Business Checking",
+   "reward_type": "cash",
+   "reward_value": 500,
+   "regions": [
+    "PA"
+   ],
+   "expired": false,
+   "is_offer": false,
+   "url": "https://www.doctorofcredit.com/pa-only-penn-community-bank-300-business-checking/",
+   "published": "2026-12-29",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31"
   },
   {
    "id": "pa-only-psecu-100-250-checking-bonus",
@@ -64,7 +162,7 @@
    "url": "https://www.doctorofcredit.com/pa-only-psecu-100-250-checking-bonus/",
    "published": "2026-12-29",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   {
    "id": "ca-california-coast-credit-union-150-checking-bonus-direct-deposit-required",
@@ -81,37 +179,7 @@
    "url": "https://www.doctorofcredit.com/ca-california-coast-credit-union-150-checking-bonus-direct-deposit-required/",
    "published": "2026-12-27",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30"
-  },
-  {
-   "id": "relay-financial-banking-100-signup-bonus-for-depositing-100",
-   "category": "bank",
-   "institution": "Relay Financial Banking",
-   "title": "Relay Financial Banking $100 Signup Bonus For Depositing $100",
-   "reward_type": "cash",
-   "reward_value": 100,
-   "regions": [],
-   "expired": false,
-   "is_offer": true,
-   "url": "https://www.doctorofcredit.com/relay-financial-banking-100-signup-bonus-for-depositing-100/",
-   "published": "2026-12-27",
-   "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30"
-  },
-  {
-   "id": "sofi-checking-5000-direct-deposit-required",
-   "category": "bank",
-   "institution": "SoFi Checking & Savings",
-   "title": "SoFi Checking & Savings $400 + $400 Signup Bonus (Nationwide; Requires $5,000 Direct Deposit)",
-   "reward_type": "cash",
-   "reward_value": 400,
-   "regions": [],
-   "expired": false,
-   "is_offer": true,
-   "url": "https://www.doctorofcredit.com/sofi-checking-5000-direct-deposit-required/",
-   "published": "2026-12-27",
-   "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   {
    "id": "ga-select-counties-robins-financial-credit-union-200-checking-bonus",
@@ -128,7 +196,7 @@
    "url": "https://www.doctorofcredit.com/ga-select-counties-robins-financial-credit-union-200-checking-bonus/",
    "published": "2026-12-26",
    "first_seen": "2026-11-01",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   {
    "id": "giftcards-com-5-off-select-one4all-giftcards",
@@ -203,7 +271,7 @@
    "url": "https://www.doctorofcredit.com/swagbucks-signup-for-sofi-invest-get-75-bonus-100-deposit-required/",
    "published": "2026-12-22",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   {
    "id": "ally-invest-brokerage-100-300-bonus-with-5000-30000-transfer-nationwide-180-day-hold",
@@ -218,7 +286,7 @@
    "url": "https://www.doctorofcredit.com/ally-invest-brokerage-100-300-bonus-with-5000-30000-transfer-nationwide-180-day-hold/",
    "published": "2026-12-21",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   {
    "id": "ca-cathedal-city-only-sun-community-federal-credit-union-250-checking-bonus",
@@ -338,7 +406,7 @@
    "url": "https://www.doctorofcredit.com/ia-ne-cobalt-credit-union-1200-checking-bonus/",
    "published": "2026-12-20",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   {
    "id": "il-in-branch-only-hometown-national-bank-200-checking-100-savings-bonus",
@@ -373,7 +441,7 @@
    "url": "https://www.doctorofcredit.com/ma-fidelity-bank-up-to-250-checking-bonus/",
    "published": "2026-12-20",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   {
    "id": "ny-great-erie-federal-credit-union-200-checking-bonus",
@@ -441,7 +509,7 @@
    "url": "https://www.doctorofcredit.com/san-diego-ca-mypoint-credit-union-500-checking-bonus/",
    "published": "2026-12-20",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   {
    "id": "tx-only-tdecu-100-checking-bonus",
@@ -1258,21 +1326,6 @@
    "published": "2026-12-01",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-19"
-  },
-  {
-   "id": "affinity-federal-credit-union-350-checking-bonus",
-   "category": "bank",
-   "institution": "Affinity Federal Credit Union",
-   "title": "Affinity Federal Credit Union $350 Checking Bonus",
-   "reward_type": "cash",
-   "reward_value": 350,
-   "regions": [],
-   "expired": true,
-   "is_offer": true,
-   "url": "https://www.doctorofcredit.com/affinity-federal-credit-union-350-checking-bonus/",
-   "published": "2026-12-01",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-10"
   },
   {
    "id": "bjs-wholesale-100-doordash-p-giftcard-for-79-99-limit-3",
