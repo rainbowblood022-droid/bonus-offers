@@ -28,7 +28,7 @@
   }
  ],
  "updated": {
-  "bank": "2026-12-31",
+  "bank": "2027-01-01",
   "credit_card": "2026-12-30",
   "brokerage": "2026-12-31",
   "debit_card": "2026-12-30",
@@ -51,7 +51,22 @@
    "url": "https://www.doctorofcredit.com/oh-in-branch-the-union-bank-co-200-checking-bonus/",
    "published": "2027-01-02",
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
+  },
+  {
+   "id": "chase-you-invest-bonus-200-625-bonus-with-25000-250000-investment-account",
+   "category": "brokerage",
+   "institution": "J.P. Morgan Self-Directed Investing",
+   "title": "J.P. Morgan Self-Directed Investing Up To $1,000 Bonus With $5k-$250k Invested [+$150 Rakuten]",
+   "reward_type": "cash",
+   "reward_value": 1000,
+   "regions": [],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/chase-you-invest-bonus-200-625-bonus-with-25000-250000-investment-account/",
+   "published": "2026-12-31",
+   "first_seen": "2026-11-01",
+   "last_seen": "2027-01-01"
   },
   {
    "id": "affinity-federal-credit-union-350-checking-bonus",
@@ -70,7 +85,7 @@
    "url": "https://www.doctorofcredit.com/affinity-federal-credit-union-350-checking-bonus/",
    "published": "2026-12-30",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "relay-financial-banking-100-signup-bonus-for-depositing-100",
@@ -85,7 +100,7 @@
    "url": "https://www.doctorofcredit.com/relay-financial-banking-100-signup-bonus-for-depositing-100/",
    "published": "2026-12-30",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "sofi-checking-5000-direct-deposit-required",
@@ -100,7 +115,7 @@
    "url": "https://www.doctorofcredit.com/sofi-checking-5000-direct-deposit-required/",
    "published": "2026-12-30",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "tastytrade-1-5-transfer-bonus-up-to-3000-100-referral-24-month-hold",
@@ -115,7 +130,7 @@
    "url": "https://www.doctorofcredit.com/tastytrade-1-5-transfer-bonus-up-to-3000-100-referral-24-month-hold/",
    "published": "2026-12-30",
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "must-be-a-member-of-a-christian-ministry-christian-community-credit-union-100-checking-100-savings",
@@ -130,7 +145,7 @@
    "url": "https://www.doctorofcredit.com/must-be-a-member-of-a-christian-ministry-christian-community-credit-union-100-checking-100-savings/",
    "published": "2026-12-29",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "pa-only-penn-community-bank-300-business-checking",
@@ -147,7 +162,7 @@
    "url": "https://www.doctorofcredit.com/pa-only-penn-community-bank-300-business-checking/",
    "published": "2026-12-29",
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "pa-only-psecu-100-250-checking-bonus",
@@ -162,7 +177,7 @@
    "url": "https://www.doctorofcredit.com/pa-only-psecu-100-250-checking-bonus/",
    "published": "2026-12-29",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "ca-california-coast-credit-union-150-checking-bonus-direct-deposit-required",
@@ -179,7 +194,7 @@
    "url": "https://www.doctorofcredit.com/ca-california-coast-credit-union-150-checking-bonus-direct-deposit-required/",
    "published": "2026-12-27",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "ga-select-counties-robins-financial-credit-union-200-checking-bonus",
@@ -196,7 +211,7 @@
    "url": "https://www.doctorofcredit.com/ga-select-counties-robins-financial-credit-union-200-checking-bonus/",
    "published": "2026-12-26",
    "first_seen": "2026-11-01",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "giftcards-com-5-off-select-one4all-giftcards",
@@ -271,7 +286,7 @@
    "url": "https://www.doctorofcredit.com/swagbucks-signup-for-sofi-invest-get-75-bonus-100-deposit-required/",
    "published": "2026-12-22",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "ally-invest-brokerage-100-300-bonus-with-5000-30000-transfer-nationwide-180-day-hold",
@@ -286,7 +301,7 @@
    "url": "https://www.doctorofcredit.com/ally-invest-brokerage-100-300-bonus-with-5000-30000-transfer-nationwide-180-day-hold/",
    "published": "2026-12-21",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "ca-cathedal-city-only-sun-community-federal-credit-union-250-checking-bonus",
@@ -406,7 +421,7 @@
    "url": "https://www.doctorofcredit.com/ia-ne-cobalt-credit-union-1200-checking-bonus/",
    "published": "2026-12-20",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "il-in-branch-only-hometown-national-bank-200-checking-100-savings-bonus",
@@ -509,7 +524,7 @@
    "url": "https://www.doctorofcredit.com/san-diego-ca-mypoint-credit-union-500-checking-bonus/",
    "published": "2026-12-20",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   {
    "id": "tx-only-tdecu-100-checking-bonus",
@@ -2820,21 +2835,6 @@
    "published": "2026-10-13",
    "first_seen": "2026-11-01",
    "last_seen": "2026-11-10"
-  },
-  {
-   "id": "chase-you-invest-bonus-200-625-bonus-with-25000-250000-investment-account",
-   "category": "brokerage",
-   "institution": "J.P. Morgan Self-Directed Investing",
-   "title": "J.P. Morgan Self-Directed Investing Up To $1,000 Bonus With $5k-$250k Invested [+$100 Rakuten]",
-   "reward_type": "cash",
-   "reward_value": 1000,
-   "regions": [],
-   "expired": false,
-   "is_offer": true,
-   "url": "https://www.doctorofcredit.com/chase-you-invest-bonus-200-625-bonus-with-25000-250000-investment-account/",
-   "published": "2026-10-10",
-   "first_seen": "2026-11-01",
-   "last_seen": "2026-12-31"
   },
   {
    "id": "capital-one-shopping-get-18-5-on-visa-giftcards-up-to-16-on-other-brands",
