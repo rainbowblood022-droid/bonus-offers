@@ -28,7 +28,7 @@
   }
  ],
  "updated": {
-  "bank": "2027-01-01",
+  "bank": "2027-01-02",
   "credit_card": "2026-12-30",
   "brokerage": "2027-01-01",
   "debit_card": "2026-12-30",
@@ -36,6 +36,74 @@
   "gift_card": "2026-12-26"
  },
  "offers": [
+  {
+   "id": "ct-de-d-c-md-nj-ny-pa-va-wv-in-branch-mt-bank-400-business-checking-bonus",
+   "category": "bank",
+   "institution": "M&T Bank",
+   "title": "M&T Bank $300-$1,500 Business Checking Bonus",
+   "reward_type": "cash",
+   "reward_value": 1500,
+   "regions": [
+    "MA",
+    "CT",
+    "DE",
+    "MD",
+    "NJ",
+    "NY",
+    "PA",
+    "VA",
+    "WV"
+   ],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/ct-de-d-c-md-nj-ny-pa-va-wv-in-branch-mt-bank-400-business-checking-bonus/",
+   "published": "2027-01-02",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02"
+  },
+  {
+   "id": "in-ky-mn-mi-old-national-bank-300-450-checking-bonus",
+   "category": "bank",
+   "institution": "Old National Bank",
+   "title": "Old National Bank $350/$650 Checking Bonus",
+   "reward_type": "cash",
+   "reward_value": 650,
+   "regions": [
+    "IA",
+    "IL",
+    "IN",
+    "KY",
+    "MN",
+    "WI",
+    "TN",
+    "ND",
+    "MI"
+   ],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/in-ky-mn-mi-old-national-bank-300-450-checking-bonus/",
+   "published": "2027-01-02",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02"
+  },
+  {
+   "id": "mi-omni-community-credit-union-200-checking-bonus",
+   "category": "bank",
+   "institution": "OMNI Community Credit Union",
+   "title": "OMNI Community Credit Union $400 Referral Checking Bonus",
+   "reward_type": "cash",
+   "reward_value": 400,
+   "regions": [
+    "MI",
+    "IN"
+   ],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/mi-omni-community-credit-union-200-checking-bonus/",
+   "published": "2027-01-02",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02"
+  },
   {
    "id": "oh-in-branch-the-union-bank-co-200-checking-bonus",
    "category": "bank",
@@ -51,7 +119,77 @@
    "url": "https://www.doctorofcredit.com/oh-in-branch-the-union-bank-co-200-checking-bonus/",
    "published": "2027-01-02",
    "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
+  },
+  {
+   "id": "wi-fortifi-bank-150-bonus",
+   "category": "bank",
+   "institution": "Fortifi Bank",
+   "title": "Fortifi Bank $150 Bonus",
+   "reward_type": "cash",
+   "reward_value": 150,
+   "regions": [
+    "WI"
+   ],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/wi-fortifi-bank-150-bonus/",
+   "published": "2027-01-02",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02"
+  },
+  {
+   "id": "md-d-c-va-lafayette-federal-credit-union-100-checking-bonus-2",
+   "category": "bank",
+   "institution": "Lafayette Federal Credit Union",
+   "title": "Lafayette Federal Credit Union $300 Checking Bonus",
+   "reward_type": "cash",
+   "reward_value": 300,
+   "regions": [
+    "MD",
+    "VA"
+   ],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/md-d-c-va-lafayette-federal-credit-union-100-checking-bonus-2/",
+   "published": "2027-01-01",
+   "first_seen": "2026-11-20",
+   "last_seen": "2027-01-02"
+  },
+  {
+   "id": "mo-ks-only-hawthorn-bank-300-checking-bonus",
+   "category": "bank",
+   "institution": "Hawthorn Bank",
+   "title": "Hawthorn Bank $300 Checking Bonus",
+   "reward_type": "cash",
+   "reward_value": 300,
+   "regions": [
+    "MO",
+    "KS"
+   ],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/mo-ks-only-hawthorn-bank-300-checking-bonus/",
+   "published": "2027-01-01",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02"
+  },
+  {
+   "id": "wa-only-wecu-250-checking-bonus",
+   "category": "bank",
+   "institution": "WECU",
+   "title": "WECU $400 Checking Bonus",
+   "reward_type": "cash",
+   "reward_value": 400,
+   "regions": [
+    "WA"
+   ],
+   "expired": false,
+   "is_offer": true,
+   "url": "https://www.doctorofcredit.com/wa-only-wecu-250-checking-bonus/",
+   "published": "2027-01-01",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02"
   },
   {
    "id": "chase-you-invest-bonus-200-625-bonus-with-25000-250000-investment-account",
@@ -66,7 +204,7 @@
    "url": "https://www.doctorofcredit.com/chase-you-invest-bonus-200-625-bonus-with-25000-250000-investment-account/",
    "published": "2026-12-31",
    "first_seen": "2026-11-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "affinity-federal-credit-union-350-checking-bonus",
@@ -85,7 +223,7 @@
    "url": "https://www.doctorofcredit.com/affinity-federal-credit-union-350-checking-bonus/",
    "published": "2026-12-30",
    "first_seen": "2026-12-03",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "relay-financial-banking-100-signup-bonus-for-depositing-100",
@@ -100,7 +238,7 @@
    "url": "https://www.doctorofcredit.com/relay-financial-banking-100-signup-bonus-for-depositing-100/",
    "published": "2026-12-30",
    "first_seen": "2026-12-29",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "sofi-checking-5000-direct-deposit-required",
@@ -115,7 +253,7 @@
    "url": "https://www.doctorofcredit.com/sofi-checking-5000-direct-deposit-required/",
    "published": "2026-12-30",
    "first_seen": "2026-12-29",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "tastytrade-1-5-transfer-bonus-up-to-3000-100-referral-24-month-hold",
@@ -130,7 +268,7 @@
    "url": "https://www.doctorofcredit.com/tastytrade-1-5-transfer-bonus-up-to-3000-100-referral-24-month-hold/",
    "published": "2026-12-30",
    "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "must-be-a-member-of-a-christian-ministry-christian-community-credit-union-100-checking-100-savings",
@@ -145,7 +283,7 @@
    "url": "https://www.doctorofcredit.com/must-be-a-member-of-a-christian-ministry-christian-community-credit-union-100-checking-100-savings/",
    "published": "2026-12-29",
    "first_seen": "2026-12-29",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "pa-only-penn-community-bank-300-business-checking",
@@ -162,7 +300,7 @@
    "url": "https://www.doctorofcredit.com/pa-only-penn-community-bank-300-business-checking/",
    "published": "2026-12-29",
    "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "pa-only-psecu-100-250-checking-bonus",
@@ -1893,24 +2031,6 @@
    "published": "2026-11-16",
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-26"
-  },
-  {
-   "id": "md-d-c-va-lafayette-federal-credit-union-100-checking-bonus-2",
-   "category": "bank",
-   "institution": "Lafayette Federal Credit Union",
-   "title": "Lafayette Federal Credit Union $300 Checking Bonus",
-   "reward_type": "cash",
-   "reward_value": 300,
-   "regions": [
-    "MD",
-    "VA"
-   ],
-   "expired": false,
-   "is_offer": true,
-   "url": "https://www.doctorofcredit.com/md-d-c-va-lafayette-federal-credit-union-100-checking-bonus-2/",
-   "published": "2026-11-15",
-   "first_seen": "2026-11-20",
-   "last_seen": "2026-11-24"
   },
   {
    "id": "nh-ma-ri-ct-de-ny-nj-pa-or-fl-in-branch-santander-400-checking-bonus",
